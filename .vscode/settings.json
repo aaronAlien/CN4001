@@ -1,4 +1,0 @@
-{
-    "java.project.referencedLibraries": ["lib/**/*.jar"],
-    "jdk.runConfig.vmOptions": "--class-path C:/Users/AARON/Documents/UNI/software_dev/assessment/lib/junit-platform-console-standalone-6.1.3.jar"
-}
