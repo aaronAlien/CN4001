@@ -1,6 +1,6 @@
 public class Product {
     // keep vars private
-    private String name;
+    private final String name; // no changes made
     private int stockLevel;
     private double price;
 
